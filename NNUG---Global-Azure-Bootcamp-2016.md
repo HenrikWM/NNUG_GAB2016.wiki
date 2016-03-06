@@ -6,8 +6,9 @@ This is a collection of workshop assignments that was given during NNUG's Global
 
 ## Before you begin
 
-If you are going to follow all of the steps in this assignment, then make sure you have all of the prerequisites:
+Before you begin work on the assignments, make sure you have all of the prerequisites:
 
 * Have a PC with Visual Studio 2015 Community or higher with latest updates installed
+** Ensure you have Cloud Explorer and that you are logged in and see your Azure-resources
 * Have installed the latest version of Azure SDK
 * Have an account for the Azure-portal with an active subscription
