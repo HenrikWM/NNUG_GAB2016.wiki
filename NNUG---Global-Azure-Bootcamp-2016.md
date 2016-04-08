@@ -12,3 +12,7 @@ Before you begin work on the assignments, make sure you have all of the prerequi
 * Have installed the latest version of Azure SDK
 * Have an account for the Azure-portal with an active subscription
 * Have an overview of how to get started using the [DocumentDB in Azure](https://azure.microsoft.com/en-us/documentation/articles/documentdb-dotnet-application/)
+
+## Scenario
+
+![Scenario diagram](https://github.com/HenrikWM/NNUG_GAB2016/blob/master/src/Assets/GAB2016%20-%20Diagrams.png)
