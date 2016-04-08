@@ -15,4 +15,4 @@ Before you begin work on the assignments, make sure you have all of the prerequi
 
 ## Scenario
 
-![Scenario diagram](https://github.com/HenrikWM/NNUG_GAB2016/blob/master/src/Assets/GAB2016%20-%20Diagrams.png)
+![Scenario diagram](https://raw.githubusercontent.com/HenrikWM/NNUG_GAB2016/master/src/Assets/GAB2016%20-%20Diagrams.png)
