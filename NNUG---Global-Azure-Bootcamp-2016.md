@@ -65,16 +65,19 @@ In the **Create App Service** window you will need to provide the **API App Name
 * **API App Name**: enter a name following our GAB2016 naming convention. E.g.: `nnug-gab2016-hwm-employeerecords-api`
 * **Subscription**: Select the Azure subscription you want your app to be associated with
 * **Resource Group**: Select or create a new **Resource Group**. We recommend you create a new one for GAB2016 and name it according to our naming convention `nnug-gab2016-<your initials>`, e.g. `nnug-gab2016-hwm`. Select a **Location** close to you.
-* **App Service Plan**: Select or create a new **App Service Plan** for your app. We recommend you create a new one for GAB2016 and name it according to our naming convention just like in the **Resource Group**-step. In addition to selecting a **Location**, select the `Free` **Size** for your plan. When you're back at the **Create App Service** window, click the **Create**-button. Visual Studio will now create a `pubxml`-file which is the **Publish Profile** used to deploy your project (<Project> -> Properties -> Publish Profiles) that stores the details you have provided, including **Web Deploy** endpoints and credentials used for deployment of your app.
+* **App Service Plan**: Select or create a new **App Service Plan** for your app. We recommend you create a new one for GAB2016 and name it according to our naming convention just like in the **Resource Group**-step. In addition to selecting a **Location**, select the `Free` **Size** for your plan. When you're back at the **Create App Service** window, click on **Create**. 
+
+Visual Studio will now create a `pubxml`-file (**Publish Profile**) which are settings **Web Deploy** will use to deploy the app. It contains the details you have provided, including **Web Deploy** endpoints and generated credentials used for deployment of your app.
 
 ![](https://github.com/HenrikWM/NNUG_GAB2016/blob/master/src/Assets/Screenshots/Publishing-4.PNG)
 
-5. In the **Publish Web** window click the **Validate Connection**-button to ensure the credentials are OK. You should see a green check icon. Click on the **Publish**-button to publish the app to Azure.
+In the **Publish Web** window click the **Validate Connection**-button to ensure the credentials are OK. You should see a green check icon. Click on the **Publish**-button to publish the app to Azure.
+
+Monitor the progress in Visual Studio by opening the docked **Azure App Service Activity** window
 
 ![](https://github.com/HenrikWM/NNUG_GAB2016/blob/master/src/Assets/Screenshots/Publishing-5.PNG)
 
-6. Monitor the progress in Visual Studio by opening the docked **Azure App Service Activity** window
-7. A browser should open and navigate to your app's endpoint in Azure and contain a message similar to **This web app has been successfully created**. To disable this, open the `pubxml`-file (<Project> -> Properties -> Publish Profiles) and set the values of `LaunchSiteAfterPublish` to `False`
+A browser should open and navigate to your app's endpoint in Azure and contain a message similar to **This web app has been successfully created**. To disable this, open the `pubxml`-file (<Project> -> Properties -> Publish Profiles) and set the values of `LaunchSiteAfterPublish` to `False`
 
 ![](https://github.com/HenrikWM/NNUG_GAB2016/blob/master/src/Assets/Screenshots/Publishing-6.PNG)
 
