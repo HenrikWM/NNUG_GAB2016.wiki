@@ -53,7 +53,7 @@ Begin by right-clicking on the project in the **Solution Explorer** and in the c
 
 ![](https://github.com/HenrikWM/NNUG_GAB2016/blob/master/src/Assets/Screenshots/Publishing-1.PNG)
 
-In the **Publish Web** window click the Publish Target: **Microsoft Azure App Service**
+In the **Publish Web** window click the Publish Target: **Microsoft Azure App Service**.
 
 ![](https://github.com/HenrikWM/NNUG_GAB2016/blob/master/src/Assets/Screenshots/Publishing-2.PNG)
 
@@ -73,14 +73,14 @@ Visual Studio will now create a `pubxml`-file (**Publish Profile**) which are se
 
 In the **Publish Web** window click the **Validate Connection**-button to ensure the credentials are OK. You should see a green check icon. Click on the **Publish**-button to publish the app to Azure.
 
-Monitor the progress in Visual Studio by opening the docked **Azure App Service Activity** window
-
 ![](https://github.com/HenrikWM/NNUG_GAB2016/blob/master/src/Assets/Screenshots/Publishing-5.PNG)
 
-A browser should open and navigate to your app's endpoint in Azure and contain a message similar to **This web app has been successfully created**. To disable this, open the `pubxml`-file (<Project> -> Properties -> Publish Profiles) and set the values of `LaunchSiteAfterPublish` to `False`
+Monitor the progress in Visual Studio by opening the docked **Azure App Service Activity** window.
 
 ![](https://github.com/HenrikWM/NNUG_GAB2016/blob/master/src/Assets/Screenshots/Publishing-6.PNG)
 
-8. Open the [Azure Portal](https://portal.azure.com) and click on the **App Services** in the left menu. You should see your app in the **App Services** list with **Api App** as **App Type**.  
+A browser should open and navigate to your app's endpoint in Azure and contain a message similar to **This web app has been successfully created**. To disable this, open the `pubxml`-file (<Project> -> Properties -> Publish Profiles) and set the values of `LaunchSiteAfterPublish` to `False`.
 
 ![](https://github.com/HenrikWM/NNUG_GAB2016/blob/master/src/Assets/Screenshots/Publishing-7.PNG)
+
+Open the [Azure Portal](https://portal.azure.com) and click on the **App Services** in the left menu. You should see your app in the **App Services** list with **Api App** as **App Type**. 
