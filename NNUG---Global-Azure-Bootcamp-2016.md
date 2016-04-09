@@ -81,6 +81,6 @@ Monitor the progress in Visual Studio by opening the docked **Azure App Service 
 
 A browser should open and navigate to your app's endpoint in Azure and contain a message similar to **This web app has been successfully created**. To disable this, open the `pubxml`-file inside of your project in **Solution Explorer** (Your Project > Properties > Publish Profiles) and set the values of `LaunchSiteAfterPublish` to `False`.
 
-![](https://github.com/HenrikWM/NNUG_GAB2016/blob/master/src/Assets/Screenshots/Publishing-7.PNG)
-
 Open the [Azure Portal](https://portal.azure.com) and click on the **App Services** in the left menu. You should see your app in the **App Services** list with **Api App** as **App Type**. 
+
+![](https://github.com/HenrikWM/NNUG_GAB2016/blob/master/src/Assets/Screenshots/Publishing-7.PNG)
