@@ -29,3 +29,22 @@ E.g.: `nnug-gab2016-hwm-employeerecords-api`
 
 ### Publishing to Azure
 
+Publishing to Azure will require you to know what Resource Group you want your app to be placed in. It will also want a subscription to associate your app with. 
+
+#### Log in with your Microsoft Live ID
+
+To start things off you might want to ensure that you're logged in with your Microsoft Live ID account in Visual Studio. 1) Click on the link on the top right in Visual Studio. If you have been logged out then log in again. 
+2) Choose a **Work or School Account** if you use an account that belongs in AD, most likely you want to click **Personal account**. 
+3) Click the log in button
+
+You might also want to open the **Cloud Explorer** window (View -> Cloud Explorer) and ensure that you are logged in there as well.
+
+(screenshot)
+
+#### Publishing an app
+
+This guide will show you how to publish an **Azure API App** (ASP.NET 4.5.2 Templates) but the process is the same for the other Azure app templates as well.
+
+1) Begin by right-clicking on the project in the **Solution Explorer** and in the context menu click **Publish**.
+2) In the **Publish Web** window click on **Microsoft Azure App Service**
+3) 
