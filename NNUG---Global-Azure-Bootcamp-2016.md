@@ -15,8 +15,8 @@ Before you begin work on the assignments, make sure you have all of the prerequi
 
 ## Scenario
 
-![Scenario diagram](https://raw.githubusercontent.com/HenrikWM/NNUG_GAB2016/master/src/Assets/GAB2016%20-%20Diagrams.png)
-[View large version](https://raw.githubusercontent.com/HenrikWM/NNUG_GAB2016/master/src/Assets/GAB2016%20-%20Diagrams.png)
+![Scenario diagram](https://github.com/HenrikWM/NNUG_GAB2016/blob/master/src/Assets/Diagrams/Diagram%20with%20data%20flow.png)
+[View large version](https://github.com/HenrikWM/NNUG_GAB2016/blob/master/src/Assets/Diagrams/Diagram%20with%20data%20flow.png)
 
 ## Getting started
 
