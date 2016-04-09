@@ -17,3 +17,15 @@ Before you begin work on the assignments, make sure you have all of the prerequi
 
 ![Scenario diagram](https://raw.githubusercontent.com/HenrikWM/NNUG_GAB2016/master/src/Assets/GAB2016%20-%20Diagrams.png)
 [View large version](https://raw.githubusercontent.com/HenrikWM/NNUG_GAB2016/master/src/Assets/GAB2016%20-%20Diagrams.png)
+
+## Getting started
+
+### Naming your Azure resources
+
+We strongly recommend that you follow a naming convention when naming your Azure resources. This makes it easier for you to identity the resources used for GAB2016 and helps us understand your setup better should you need assistance.
+
+Suggested naming convention for GAB2016: `nnug-gab2016-<your initials>-<app name>`
+E.g.: `nnug-gab2016-hwm-employeerecords-api`
+
+### Publishing to Azure
+
