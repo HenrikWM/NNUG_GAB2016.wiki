@@ -1,0 +1,32 @@
+## DocumentDB as a repository
+
+These assignments use a `DocumentDBRepository<T>`-class to persist our entities. Its purpose is to provide an API for Create, Read, Update and Delete of our entities. 
+
+It expects to have access to the following `appSettings` provided in either an `app.config` or `web.config`:
+
+* **database**: name of the database to contain the collections for these assignments
+* **collection**: name of the collection to store entities of type `T`
+* **endpoint**: your DocumentDB service endpoint in Azure
+* **authKey**: your access-key for performing operations against your database
+
+The repository class will create the **database** and **collection** for you when you first instantiate and use it.
+
+## Retrieving DocumentDB endpoint and authkey settings from the Azure portal
+
+In this guide you will learn how to find and retrieve the `endpoint` and `authkey` setting values for your DocumentDB service in the Azure portal.
+
+### Prerequisites
+
+* Ensure you have a DocumentDB account. If not, [learn how to create an account](https://azure.microsoft.com/en-us/documentation/articles/documentdb-create-account/). 
+* Suggested naming convention for a DocumentDB account for these assignments: `nnug-gab2016-<your initials>-docdb`. E.g.: `nnug-gab2016-hwm-docdb`.
+* Create a `HiddenAppSettings.config`-file in your project in Visual Studio to store your secret appSettings. Your app.config or web.config should reference this file: `<appSettings file="HiddenAppSettings.config">`. See the `HiddenAppSettings.config.example` for reference.
+
+### Steps to retrieve settings
+
+1. Log into the Azure Portal and click on the **All resources** menu item in the left menu.
+2. Find your DocumentDB account in the **All resources** list (Type: DocumentDB Account) and click it.
+3. Click on **Settings** on the top of the blade and click on the **Keys** menu option in the blade that opens to the right.
+4. Copy the value from the **URI** field into your **endpoint** appSetting in your `HiddenAppSettings.config`-file
+5. Copy the value from the **PRIMARY KEY** field into your **authKey** appSetting in your `HiddenAppSettings.config`-file
+
+Congratulations! You should now be able to use your `DocumentDBRepository<T>`-class to persist entities to your DocumentDB account.
