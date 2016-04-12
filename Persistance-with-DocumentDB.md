@@ -1,4 +1,4 @@
-## DocumentDB as a repository
+## Setup DocumentDBRepository<T>
 
 These assignments use a `DocumentDBRepository<T>`-class to persist our entities. Its purpose is to provide an API for Create, Read, Update and Delete operations. 
 
