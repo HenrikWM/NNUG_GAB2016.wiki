@@ -13,7 +13,7 @@ It expects to have access to the following `appSettings` keys provided in `Hidde
 
 **collection**: enter a name for your project's entity collection. If you're using `DocumentDBRepository<T>` as `DocumentDBRepository<Employee>` in your `GAB.Web.EmployeeRecords.Api`-project, suggested collection name is: `Employees`. Similarly for the reports and resource planning APIs, you should have a config in those projects as well and use collection names `Reports` and `ResourcePlans`.
 
-The repository class will create the **database** and **collection** for you when you first instantiate and use it.
+The repository class will create the DocumentDB **database** and each **collection** for you when you first instantiate and use it.
 
 ## Retrieving DocumentDB endpoint and authkey settings from the Azure portal
 
