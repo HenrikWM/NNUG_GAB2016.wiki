@@ -15,6 +15,12 @@ It expects to have access to the following `appSettings` keys provided in `Hidde
 
 The repository class will create the DocumentDB **database** and each **collection** for you when you first instantiate and use it.
 
+### Verify after first-use
+
+To verify that the database and collections are created, in the **DocumentDB account** blade click on your database. Verify that you can see your collections in the **database**  blade that opens to the right.
+
+![](https://github.com/HenrikWM/NNUG_GAB2016/blob/master/src/Assets/Screenshots/DocumentDB-3.PNG)
+
 ## Retrieving DocumentDB endpoint and authkey settings from the Azure portal
 
 In this guide you will learn how to find and retrieve the `endpoint` and `authkey` setting values for your DocumentDB service in the Azure portal.
@@ -42,3 +48,5 @@ Copy the value from the **PRIMARY KEY** field into your **authKey** appSetting i
 ![](https://github.com/HenrikWM/NNUG_GAB2016/blob/master/src/Assets/Screenshots/DocumentDB-2.PNG)
 
 Congratulations! You should now be able to use your `DocumentDBRepository<T>`-class to persist entities to your DocumentDB account.
+
+After you've tested locally or in Azure, ensure that you can see
