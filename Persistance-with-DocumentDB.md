@@ -32,6 +32,7 @@ Click on **Settings** on the top of the **DocumentDB account** blade and click o
 ![](https://github.com/HenrikWM/NNUG_GAB2016/blob/master/src/Assets/Screenshots/DocumentDB-1.PNG)
 
 Copy the value from the **URI** field into your **endpoint** appSetting in your `HiddenAppSettings.config`-file
+
 Copy the value from the **PRIMARY KEY** field into your **authKey** appSetting in your `HiddenAppSettings.config`-file
 
 ![](https://github.com/HenrikWM/NNUG_GAB2016/blob/master/src/Assets/Screenshots/DocumentDB-2.PNG)
