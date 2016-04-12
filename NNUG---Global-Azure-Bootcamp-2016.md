@@ -2,7 +2,7 @@ This is a collection of workshop assignments that was given during NNUG's Global
 
 ## Overview of assignments
 
-* Use an integration technology of you own choice in Microsoft Azure to create an ERP Solution
+* Use an integration technology of you own choice in Microsoft Azure to create a simple ERP Solution workflow.
 
 ## Before you begin
 
