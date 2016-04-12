@@ -8,9 +8,9 @@ This is a collection of workshop assignments that was given during NNUG's Global
 
 Before you begin work on the assignments, make sure you have all of the prerequisites:
 
-* Have a PC with Visual Studio 2015 Community or higher with latest updates installed. Also, make sure you have Cloud Explorer available in Visual Studio and that you are logged in
-* Have installed the latest version of Azure SDK
-* Have an account for the Azure-portal with an active subscription
+* Have a PC with **Visual Studio 2015 Community** or higher with latest updates installed. Also, make sure you have **Cloud Explorer** available in **Visual Studio** and that you are logged in with an account in **Cloud Explorer**
+* Have installed the latest version of the **Azure SDK**
+* Have an account for the Azure portal with an active subscription
 * Have an overview of how to get started using the [DocumentDB in Azure](https://azure.microsoft.com/en-us/documentation/articles/documentdb-dotnet-application/)
 
 ## Scenario
