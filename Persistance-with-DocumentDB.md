@@ -48,5 +48,3 @@ Copy the value from the **PRIMARY KEY** field into your **authKey** appSetting i
 ![](https://github.com/HenrikWM/NNUG_GAB2016/blob/master/src/Assets/Screenshots/DocumentDB-2.PNG)
 
 Congratulations! You should now be able to use your `DocumentDBRepository<T>`-class to persist entities to your DocumentDB account.
-
-After you've tested locally or in Azure, ensure that you can see
