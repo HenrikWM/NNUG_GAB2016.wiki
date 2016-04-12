@@ -37,7 +37,9 @@ E.g.: `nnug-gab2016-hwm-employeerecords-api`
 
 ### Persistance with DocumentDB
 
-[Setup a DocumentDB account and resources](https://github.com/HenrikWM/NNUG_GAB2016/wiki/Persistance-with-DocumentDB) for use in the assignments.
+For these assignments we've used the DocumentDB service in Azure to persist our entities. 
+
+To get started, [setup a DocumentDB account and retrieve configurations](https://github.com/HenrikWM/NNUG_GAB2016/wiki/Persistance-with-DocumentDB) that you will need in your projects.
 
 ### Publishing to Azure
 
