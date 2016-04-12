@@ -1,6 +1,6 @@
 ## DocumentDB as a repository
 
-These assignments use a `DocumentDBRepository<T>`-class to persist our entities. Its purpose is to provide an API for Create, Read, Update and Delete of our entities. 
+These assignments use a `DocumentDBRepository<T>`-class to persist our entities. Its purpose is to provide an API for Create, Read, Update and Delete operations. 
 
 It expects to have access to the following `appSettings` provided in `HiddenAppSettings.config` pr project where it's used. Create this config file in your project basing it on the `HiddenAppSettings.config.example` with the following appSettings keys:
 
