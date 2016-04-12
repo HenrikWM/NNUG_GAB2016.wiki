@@ -1,10 +1,10 @@
-### Publishing projects to Azure
+## Publishing projects to Azure
 
 Publishing to Azure will require you to know what **Azure Subcription**, **Resource Group** and **App Service Plan** you want your app to be associated with and deployed to. You will be able to create a **Resource Group** and an **App Service Plan** by following the next steps in this guide. 
 
 If you do not have an **Azure Subscription** you can create one by visiting the [Azure Account](https://account.windowsazure.com/Home/Index) website.
 
-#### Log in with your Microsoft Live ID
+### Log in with your Microsoft Live ID
 
 To start things off you might want to ensure that you're logged in with your Microsoft Live ID account in Visual Studio. 
 
@@ -16,7 +16,7 @@ To start things off you might want to ensure that you're logged in with your Mic
 
 You might also want to open the **Cloud Explorer** window (View > Cloud Explorer) and ensure that you are logged in there as well.
 
-#### Publishing an app
+### Publishing an app
 
 This guide will show you how to publish an **Azure API App** (ASP.NET 4.5.2 Templates) but the process is the same for the other Azure app templates as well.
 
