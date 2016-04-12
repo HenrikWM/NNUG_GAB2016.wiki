@@ -35,6 +35,10 @@ We strongly recommend that you follow a naming convention when naming your Azure
 Suggested naming convention for GAB2016: `nnug-gab2016-<your initials>-<app name>`
 E.g.: `nnug-gab2016-hwm-employeerecords-api`
 
+### Persistance with DocumentDB
+
+[Setup a DocumentDB account and resources](https://github.com/HenrikWM/NNUG_GAB2016/wiki/Persistance-with-DocumentDB) for use in the assignments.
+
 ### Publishing to Azure
 
 Publishing to Azure will require you to know what **Azure Subcription**, **Resource Group** and **App Service Plan** you want your app to be associated with and deployed to. You will be able to create a **Resource Group** and an **App Service Plan** by following the next steps in this guide. 
