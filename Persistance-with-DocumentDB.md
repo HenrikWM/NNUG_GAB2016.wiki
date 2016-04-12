@@ -17,7 +17,7 @@ The repository class will create the DocumentDB **database** and each **collecti
 
 ### Verify after first-use
 
-To verify that the database and collections are created, in the **DocumentDB account** blade click on your database. Verify that you can see your collections in the **database**  blade that opens to the right.
+To verify that the database and collections are created, in the **DocumentDB account** blade click on your database. Verify that you can see your collections in the **Database**  blade that opens to the right.
 
 ![](https://github.com/HenrikWM/NNUG_GAB2016/blob/master/src/Assets/Screenshots/DocumentDB-3.PNG)
 
