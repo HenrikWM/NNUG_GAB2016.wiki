@@ -2,12 +2,16 @@
 
 These assignments use a `DocumentDBRepository<T>`-class to persist our entities. Its purpose is to provide an API for Create, Read, Update and Delete of our entities. 
 
-It expects to have access to the following `appSettings` provided in either an `app.config` or `web.config`:
+It expects to have access to the following `appSettings` provided in `HiddenAppSettings.config` pr project where it's used. Create this config file in your project basing it on the `HiddenAppSettings.config.example` with the following appSettings keys:
 
 * **database**: name of the database to contain the collections for these assignments
 * **collection**: name of the collection to store entities of type `T`
 * **endpoint**: your DocumentDB service endpoint in Azure
 * **authKey**: your access-key for performing operations against your database
+
+**database**: enter a name for your DocumentDB database. Suggested name is: `nnug-gab2016-<your initials>-docdb`
+
+**collection**: enter a name for your project's entity collection. If you're using `DocumentDBRepository<T>` as `DocumentDBRepository<Employee>` in your `GAB.Web.EmployeeRecords.Api`-project, suggested collection name is: `Employees`. Similarly for the reports and resource planning APIs, you should have a config in those projects as well and use collection names `Reports` and `ResourcePlans`.
 
 The repository class will create the **database** and **collection** for you when you first instantiate and use it.
 
