@@ -15,6 +15,21 @@ Before you begin work on the assignments, make sure you have all of the prerequi
 
 ## Scenario
 
+The business scenario is that you have services that your customer (a business manager) want you to integrate with each other in order to form a simple ERP workflow in order to calculate resource utilization of employees and departments. The business logic, persistence method and endpoints are already created for each service.
+
+The scenario consists of 4 key services: EmployeeRecords, ResourcePlanning, Calculations and Reports.
+
+**EmployeeRecords (Web & Api)**: A service to manage employees
+**ResourcePlanning (Web + Api)**: A service in which the manager can select an employee or department and plan the capacity for a given time-frame
+**Calculations (Api)**: A service which calculates capacity and utilization based on an employee or department for a given time-frame. Creates a report with the results
+**Reports (Web + Api)**: A service which the manager can use to browse reports and get an overview of utilization that have been calculated for an employee or department
+
+Your Visual Studio solution consist of projects that are seen in the diagrams below. Each **MVC ASP.NET Web Application** is a website that serves as a front-end to an Api. Each **Web Api ASP.NET Application** is the the back-end that contains business logic and integrations with other services.
+
+
+**E
+
+
 ### Data flow
 ![](https://github.com/HenrikWM/NNUG_GAB2016/blob/master/src/Assets/Diagrams/Diagram%20with%20data%20flow.png)
 
