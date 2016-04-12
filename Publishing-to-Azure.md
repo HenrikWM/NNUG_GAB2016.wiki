@@ -1,4 +1,4 @@
-## Publishing projects to Azure
+## Publishing your projects to Azure
 
 Publishing to Azure will require you to know what **Azure Subcription**, **Resource Group** and **App Service Plan** you want your app to be associated with and deployed to. You will be able to create a **Resource Group** and an **App Service Plan** by following the next steps in this guide. 
 
