@@ -23,10 +23,15 @@ In this guide you will learn how to find and retrieve the `endpoint` and `authke
 
 ### Steps to retrieve settings
 
-1. Log into the Azure Portal and click on the **All resources** menu item in the left menu.
-2. Find your DocumentDB account in the **All resources** list (Type: DocumentDB Account) and click it.
-3. Click on **Settings** on the top of the blade and click on the **Keys** menu option in the blade that opens to the right.
-4. Copy the value from the **URI** field into your **endpoint** appSetting in your `HiddenAppSettings.config`-file
-5. Copy the value from the **PRIMARY KEY** field into your **authKey** appSetting in your `HiddenAppSettings.config`-file
+Log into the Azure Portal and click on the **All resources** menu item in the left menu.
+
+Find your DocumentDB account in the **All resources** list (Type: DocumentDB Account) and click it.
+
+Click on **Settings** on the top of the **DocumentDB account** blade and click on the **Keys** menu option in the blade that opens to the right.
+
+![](https://github.com/HenrikWM/NNUG_GAB2016/blob/master/src/Assets/Screenshots/DocumentDB-1.PNG)
+
+Copy the value from the **URI** field into your **endpoint** appSetting in your `HiddenAppSettings.config`-file
+Copy the value from the **PRIMARY KEY** field into your **authKey** appSetting in your `HiddenAppSettings.config`-file
 
 Congratulations! You should now be able to use your `DocumentDBRepository<T>`-class to persist entities to your DocumentDB account.
