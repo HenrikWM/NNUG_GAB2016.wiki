@@ -4,7 +4,7 @@ These assignments use a `DocumentDBRepository<T>`-class to persist our entities.
 
 It expects to have access to the following `appSettings` keys provided in `HiddenAppSettings.config` per API-project (where it's used). Create this config file in your project and base it on the `HiddenAppSettings.config.example`-file with the following `appSettings` keys:
 
-* **database**: name of the database to contain the collections for these assignments
+* **database**: name of the database to contain our collections
 * **collection**: name of the collection to store entities of type `T`
 * **endpoint**: your DocumentDB service endpoint in Azure
 * **authKey**: your access-key for performing operations against your database
