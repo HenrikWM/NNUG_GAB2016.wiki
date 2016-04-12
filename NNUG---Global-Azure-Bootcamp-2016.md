@@ -27,7 +27,7 @@ The scenario consists of 4 key services: EmployeeRecords, ResourcePlanning, Calc
 
 **Reports (Web + Api)**: A service which the manager can use to browse reports and get an overview of utilization that have been calculated for an employee or department
 
-Your Visual Studio solution consist of projects that are seen in the diagrams below. Each **MVC ASP.NET Web Application** is a website that serves as a front-end to an Api. Each **Web Api ASP.NET Application** is the the back-end that contains business logic and integrations with other services.
+Your Visual Studio solution consist of projects that are seen in the diagrams below. Each **MVC ASP.NET Application** is a website that serves as a front-end to an Api. Each **Web Api ASP.NET Application** is the the back-end that contains business logic and integrations with other services.
 
 ### Service data flow
 ![](https://github.com/HenrikWM/NNUG_GAB2016/blob/master/src/Assets/Diagrams/Diagram%20with%20data%20flow.png)
