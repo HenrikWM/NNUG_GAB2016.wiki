@@ -2,7 +2,7 @@
 
 These assignments use a `DocumentDBRepository<T>`-class to persist our entities. Its purpose is to provide an API for Create, Read, Update and Delete operations. 
 
-It expects to have access to the following `appSettings` keys provided in `HiddenAppSettings.config` per project where it's used. Create this config file in your project and base it on the `HiddenAppSettings.config.example`-file with the following `appSettings` keys:
+It expects to have access to the following `appSettings` keys provided in `HiddenAppSettings.config` per API-project (where it's used). Create this config file in your project and base it on the `HiddenAppSettings.config.example`-file with the following `appSettings` keys:
 
 * **database**: name of the database to contain the collections for these assignments
 * **collection**: name of the collection to store entities of type `T`
