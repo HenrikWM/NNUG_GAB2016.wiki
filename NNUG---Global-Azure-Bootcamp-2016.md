@@ -29,12 +29,12 @@ The scenario consists of 4 key services: EmployeeRecords, ResourcePlanning, Calc
 
 Your Visual Studio solution consist of projects that are seen in the diagrams below. Each **MVC ASP.NET Application** is a website that serves as a front-end to an Api. Each **Web Api ASP.NET Application** is the the back-end that contains business logic and integrations with other services.
 
-### Service data flow
+### Data flow between services
 ![](https://github.com/HenrikWM/NNUG_GAB2016/blob/master/src/Assets/Diagrams/Diagram%20with%20data%20flow.png)
 
 [View large version](https://github.com/HenrikWM/NNUG_GAB2016/blob/master/src/Assets/Diagrams/Diagram%20with%20data%20flow.png)
 
-### Service data flow with Api-calls
+### Data flow between services with actual Api-calls
 ![](https://github.com/HenrikWM/NNUG_GAB2016/blob/master/src/Assets/Diagrams/Diagram%20with%20API-calls.png)
 
 [View larger version]
