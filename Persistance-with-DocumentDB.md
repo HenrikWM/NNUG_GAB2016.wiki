@@ -15,23 +15,17 @@ It expects to have access to the following `appSettings` keys provided in `Hidde
 
 The repository class will create the DocumentDB **database** and each **collection** for you when you first instantiate and use it.
 
-### Verify after first-use
-
-To verify that the database and collections are created, in the **DocumentDB account** blade click on your database. Verify that you can see your collections in the **Database**  blade that opens to the right.
-
-![](https://github.com/HenrikWM/NNUG_GAB2016/blob/master/src/Assets/Screenshots/DocumentDB-3.PNG)
-
-## Retrieving DocumentDB endpoint and authkey settings from the Azure portal
+### Retrieving DocumentDB endpoint and authkey settings from the Azure portal
 
 In this guide you will learn how to find and retrieve the `endpoint` and `authkey` setting values for your DocumentDB service in the Azure portal.
 
-### Prerequisites
+#### Prerequisites
 
 * Ensure you have a DocumentDB account. If not, [learn how to create an account](https://azure.microsoft.com/en-us/documentation/articles/documentdb-create-account/). 
 * Suggested naming convention for a DocumentDB account for these assignments: `nnug-gab2016-<your initials>-docdb`. E.g.: `nnug-gab2016-hwm-docdb`.
 * Create a `HiddenAppSettings.config`-file in your project in Visual Studio to store your secret appSettings. Your app.config or web.config should reference this file: `<appSettings file="HiddenAppSettings.config">`. See the `HiddenAppSettings.config.example` for reference.
 
-### Steps to retrieve settings
+#### Steps to retrieve settings
 
 Log into the Azure Portal and click on the **All resources** menu item in the left menu.
 
@@ -48,3 +42,9 @@ Copy the value from the **PRIMARY KEY** field into your **authKey** appSetting i
 ![](https://github.com/HenrikWM/NNUG_GAB2016/blob/master/src/Assets/Screenshots/DocumentDB-2.PNG)
 
 Congratulations! You should now be able to use your `DocumentDBRepository<T>`-class to persist entities to your DocumentDB account.
+
+### Verify setup after first-use
+
+To verify that the database and collections are created, in the **DocumentDB account** blade click on your database. Verify that you can see your collections in the **Database**  blade that opens to the right.
+
+![](https://github.com/HenrikWM/NNUG_GAB2016/blob/master/src/Assets/Screenshots/DocumentDB-3.PNG)
