@@ -31,6 +31,15 @@ Your Visual Studio solution consist of projects that are seen in the diagrams be
 [View larger version]
 (https://github.com/HenrikWM/NNUG_GAB2016/blob/master/src/Assets/Diagrams/Diagram%20with%20API-calls.png)
 
+## Business acceptance criteria
+
+When you have successfully completed this assignment, the business acceptance test that the manager will perform will be to:
+
+1. Open the employee website and create an employee.
+2. Open the resource planning website and create a work plan for the employee that you just created.
+3. Still on the resource planning website, calculate the utilization for the resource plan that you just created (click the "Calculate"-link). The "Calculate"-link should turn into a "View report"-link once the report has been created.
+4. Open the reports website and verify that you see a report for the plan you created and see a utilization value.
+
 ## Assignment 1
 
 1. Open a git shell and clone the repository: `git clone https://github.com/HenrikWM/NNUG_GAB2016`
@@ -46,12 +55,4 @@ Your Visual Studio solution consist of projects that are seen in the diagrams be
 ## Assignment 3
 
 1. Create the missing integrations so that the services can communicate (see diagrams above).
-
-## Business acceptance criteria
-
-The business acceptance test that the manager will perform will be to:
-
-1. Open the employee website and create an employee.
-2. Open the resource planning website and create a work plan for the employee that you just created.
-3. Still on the resource planning website, calculate the utilization for the resource plan that you just created (click the "Calculate"-button)
-4. Open the reports website and verify that you see a report for the plan you created and see a utilization value.
+2. Create the "View report"-link on the resource planning website (Step 3 in the business acceptance criteria).
