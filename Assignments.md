@@ -55,4 +55,5 @@ When you have successfully completed this assignment, the business acceptance te
 ## Assignment 3
 
 1. Create the missing integrations so that the services can communicate (see diagrams above).
-2. Create the "View report"-link on the resource planning website (Step 3 in the business acceptance criteria).
+2. (optional) Create the "View report"-link on the resource planning website (Step 3 in the business acceptance criteria).
+3. (optional) Calculate utilization for a department
