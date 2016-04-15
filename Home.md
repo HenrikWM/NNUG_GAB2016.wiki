@@ -32,8 +32,11 @@ E.g.: `nnug-gab2016-hwm-employeerecords-api`
 3. Make sure you have your SubscriptionID ready
 4. Make sure you have an empty Resource Group (note the name).
 5. Run deploy.ps1 (or deploy.sh / DeploymentHelper.cs if you prefer)
+
 [How to run with powershell/cli](https://azure.microsoft.com/en-us/documentation/articles/powershell-azure-resource-manager/)
+
 [Powershell vs Azure tips](https://azure.microsoft.com/en-us/blog/azps-1-0/)
+
 ### Persistance with DocumentDB
 
 For these assignments we've used the DocumentDB service in Azure to persist our entities. 
