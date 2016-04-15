@@ -34,7 +34,7 @@ Your Visual Studio solution consist of projects that are seen in the diagrams be
 ## Assignment 1
 
 1. Open a git shell and clone the repository: `git clone https://github.com/HenrikWM/NNUG_GAB2016`
-2. Checkout the "begin-here"-branch: `git checkout begin-here`
+2. Checkout the `begin-here` branch: `git checkout begin-here`
 3. [Setup DocumentDB](https://github.com/HenrikWM/NNUG_GAB2016/wiki/Persistance-with-DocumentDB)
 
 ## Assignment 2
