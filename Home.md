@@ -28,10 +28,13 @@ E.g.: `nnug-gab2016-hwm-employeerecords-api`
 
 ### Fast Track to Azure infrastructure with Azure Resource Manager templates
 1. Download the relevant Azure Resource Manager template files from [QuickStartWithARM-Template](https://github.co/HenrikWM/NNUG_GAB2016/tree/master/src/QuickStartWithARM-Template)
-2. Review the data in parameter.json (replace 'xyz' in the **value** property with your 'initials').
+2. Open the parameters.json and template.json files and do a Find & Replace on 'xyz' to your 'initials' and then save the files.
 3. Make sure you have your SubscriptionID ready
-4. Make sure you have an empty Resource Group (note the name).
-5. Run deploy.ps1 (or deploy.sh / DeploymentHelper.cs if you prefer)
+4. Make sure you have an empty Resource Group (take note of the name).
+5. Run deploy.ps1 (or deploy.sh / DeploymentHelper.cs if you prefer). This may take up to 10 minutes.
+6. After the script has completed find your Resource Group in the Azure portal. Click it and inspect the resources. It should look something like this screenshot below:
+
+![](https://github.com/HenrikWM/NNUG_GAB2016/blob/master/src/Assets/Screenshots/deploywithscript.png)
 
 [How to run with powershell/cli](https://azure.microsoft.com/en-us/documentation/articles/powershell-azure-resource-manager/)
 
