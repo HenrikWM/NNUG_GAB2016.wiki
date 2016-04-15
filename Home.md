@@ -36,6 +36,8 @@ E.g.: `nnug-gab2016-hwm-employeerecords-api`
 
 ![](https://github.com/HenrikWM/NNUG_GAB2016/blob/master/src/Assets/Screenshots/deploywithscript.png)
 
+### Reference
+
 [How to run with powershell/cli](https://azure.microsoft.com/en-us/documentation/articles/powershell-azure-resource-manager/)
 
 [Powershell vs Azure tips](https://azure.microsoft.com/en-us/blog/azps-1-0/)
