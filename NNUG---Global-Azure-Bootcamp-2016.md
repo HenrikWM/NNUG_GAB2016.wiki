@@ -42,7 +42,9 @@ Your Visual Studio solution consist of projects that are seen in the diagrams be
 
 ## Getting started
 
-Before you start to code and create services in Azure, we recommend that you read through the following sections in order to start off on the right track. They contain helpful tips on naming resources, how to get started with DocumentDB on a new project and how to eventually publish your Web & Api Apps to Azure.
+Before you start on the [assignments](https://github.com/HenrikWM/NNUG_GAB2016/wiki/Assignments) we recommend that you read through the following sections in order to start off on the right track. They contain helpful tips on naming resources, how to get started with DocumentDB on a new project and how to eventually publish your Web & Api Apps to Azure.
+
+When you have read through the sections beneath, you are ready to [to begin](https://github.com/HenrikWM/NNUG_GAB2016/wiki/Assignments).
 
 ### Naming your Azure resources
 
