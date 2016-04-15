@@ -49,8 +49,8 @@ When you have successfully completed this assignment, the business acceptance te
 ## Assignment 2
 
 1. [Publish](https://github.com/HenrikWM/NNUG_GAB2016/wiki/Publishing-projects-to-Azure) the services to Azure. 
-2. Verify that the [Swagger-endpoint](https://azure.microsoft.com/en-us/documentation/articles/app-service-api-dotnet-get-started/#use-swagger-metadata-and-ui) (API-documentation) is live for each of the Apis. 
-3. Use a REST-tool (e.g. [Postman](https://www.getpostman.com/)) to verify that the Apis are working.
+2. Verify that [Swagger](https://azure.microsoft.com/en-us/documentation/articles/app-service-api-dotnet-get-started/#use-swagger-metadata-and-ui) (API-documentation) is live for each of the Apis. 
+3. Use a REST-tool (e.g. [Postman](https://www.getpostman.com/)) or Swagger to verify that the Apis are working.
 
 ## Assignment 3
 
