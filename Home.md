@@ -37,6 +37,8 @@ E.g.: `nnug-gab2016-hwm-employeerecords-api`
 
 [Powershell vs Azure tips](https://azure.microsoft.com/en-us/blog/azps-1-0/)
 
+[Install and Configure Azure Powershell](https://azure.microsoft.com/en-us/documentation/articles/powershell-install-configure/)
+
 ### Persistance with DocumentDB
 
 For these assignments we've used the DocumentDB service in Azure to persist our entities. 
