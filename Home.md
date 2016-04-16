@@ -27,7 +27,7 @@ Suggested naming convention for GAB2016: `nnug-gab2016-<your initials>-<app name
 E.g.: `nnug-gab2016-hwm-employeerecords-api`
 
 ### Fast Track to Azure infrastructure with Azure Resource Manager templates
-1. Download the relevant Azure Resource Manager template files from [QuickStartWithARM-Template](https://github.co/HenrikWM/NNUG_GAB2016/tree/master/src/QuickStartWithARM-Template)
+1. Download the relevant Azure Resource Manager template files from [QuickStartWithARM-Template](https://github.com/HenrikWM/NNUG_GAB2016/tree/master/src/QuickStartWithARM-Template)
 2. Open the parameters.json and template.json files and do a Find & Replace on 'xyz' to your 'initials' and then save the files.
 3. Make sure you have your SubscriptionID ready
 4. Make sure you have an empty Resource Group (take note of the name).
